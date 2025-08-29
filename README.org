@@ -1,0 +1,16 @@
+#+TITLE: Eshell-follow
+#+AUTHOR: Laluxx
+
+#+begin_src shell
+mkdir ~/.config/emacs/lisp
+cd ~/.config/emacs/lisp
+git clone https://github.com/lalux/eshell-follow
+#+end_src>
+
+#+begin_src emacs-lisp
+
+(use-package eshell-follow
+  :load-path "~/.config/emacs/lisp/eshell-follow"
+  :config (eshell-follow-mode 1))
+
+#+end_src>
